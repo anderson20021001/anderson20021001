@@ -69,34 +69,6 @@ curiosidade: apaixonado por transformar dados em decisões
 
 ---
 
-## 📊 Estatísticas do GitHub
-
-<div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=anderson20021001&show_icons=true&theme=github_dark&hide_border=true&title_color=3CB371&icon_color=3CB371&text_color=c9d1d9&bg_color=0d1117"/>
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anderson20021001&layout=compact&theme=github_dark&hide_border=true&title_color=3CB371&text_color=c9d1d9&bg_color=0d1117"/>
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=anderson20021001&theme=github-dark&hide_border=true&background=0D1117&ring=3CB371&fire=3CB371&currStreakLabel=3CB371"/>
-</div>
-
----
-
-## 🏆 Troféus
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=anderson20021001&theme=algolia&column=4&margin-w=15&margin-h=15&no-frame=true&no-bg=true"/>
-</div>
-
----
-
-## 📈 Gráfico de Contribuições
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=anderson20021001&theme=github-compact&hide_border=true&bg_color=0D1117&color=3CB371&line=3CB371&point=FFFFFF"/>
-</div>
-
----
 
 ## 🌐 Conecte-se comigo
 
