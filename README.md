@@ -1,4 +1,4 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:0D1117,100:2EA44F&height=200&section=header&text=Anderson%20Andr%C3%A9&fontSize=50&fontColor=ffffff&animation=fadeIn&desc=Analista%20de%20Sistemas%20%7C%20Back-end%20%26%20Dados&descSize=18&descAlignY=72"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:2EA44F&height=200&section=header&text=Anderson%20Andr%C3%A9&fontSize=46&fontColor=ffffff&desc=Analista%20de%20Sistemas%20%7C%20Back-end%20e%20Dados&descSize=18&descAlignY=60" alt="Anderson André"/>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&duration=3000&pause=900&color=2EA44F&center=true&vCenter=true&width=700&lines=Ol%C3%A1%2C+eu+sou+o+Anderson+%F0%9F%91%8B;Sistemas+para+a+sa%C3%BAde+p%C3%BAblica;Python+%7C+PHP+%7C+Laravel+%7C+SQL;Dashboards+de+BI+e+pipelines+de+ETL" alt="Apresentação animada"/>
