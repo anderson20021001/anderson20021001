@@ -1,81 +1,49 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=3CB371&height=180&section=header&text=Anderson%20Andr%C3%A9&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Backend%20Developer%20%7C%20Business%20Intelligence%20Developer&descAlignY=58&descSize=18"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:0D1117,100:2EA44F&height=200&section=header&text=Anderson%20Andr%C3%A9&fontSize=50&fontColor=ffffff&animation=fadeIn&desc=Analista%20de%20Sistemas%20%7C%20Back-end%20%26%20Dados&descSize=18&descAlignY=72"/>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=26&duration=3500&pause=1000&color=3CB371&center=true&vCenter=true&width=800&lines=Ol%C3%A1%2C+eu+sou+o+Anderson+%F0%9F%91%8B;Backend+Developer+%7C+PHP;Business+Intelligence+Developer;Power+BI+%7C+SQL+Server+%7C+MySQL;Sempre+aprendendo+algo+novo+%F0%9F%9A%80" />
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&duration=3000&pause=900&color=2EA44F&center=true&vCenter=true&width=700&lines=Ol%C3%A1%2C+eu+sou+o+Anderson+%F0%9F%91%8B;Sistemas+para+a+sa%C3%BAde+p%C3%BAblica;Python+%7C+PHP+%7C+Laravel+%7C+SQL;Dashboards+de+BI+e+pipelines+de+ETL" alt="Apresentação animada"/>
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/anderson01ass/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-3CB371?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="https://www.instagram.com/andersonandre.ofc/">
-    <img src="https://img.shields.io/badge/Instagram-Follow-3CB371?style=for-the-badge&logo=instagram&logoColor=white"/>
-  </a>
-  <a href="https://x.com/Anderso20858457">
-    <img src="https://img.shields.io/badge/X-Follow-3CB371?style=for-the-badge&logo=x&logoColor=white"/>
-  </a>
+  <a href="https://www.linkedin.com/in/anderson01ass/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://www.instagram.com/andersonandre.ofc/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
+  <a href="https://x.com/Anderso20858457"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
+  <img src="https://komarev.com/ghpvc/?username=anderson20021001&style=for-the-badge&color=2EA44F&label=VISITAS" alt="Visitas ao perfil"/>
 </p>
+
+## 👨‍💻 Sobre mim
+
+Sou Analista de Sistemas na **Viva Rio** e trabalho com sistemas de saúde no Rio de Janeiro. Construo sistemas web internos, dashboards e pipelines de dados que ajudam a gestão a decidir com informação confiável.
+
+- 🏥 Foco em tecnologia para a **saúde pública**
+- 📊 BI com **Power BI** e **DAX**
+- ⚙️ Back-end com **PHP/Laravel** e **Python**
+- 🎓 Engenharia de Software (Infnet) e Ciência de Dados (Descomplica)
+
+## 🛠️ Stack
+
+**Back-end**
+
+<img src="https://skillicons.dev/icons?i=python,php,laravel,django,fastapi" alt="Python, PHP, Laravel, Django, FastAPI"/>
+
+**Front-end**
+
+<img src="https://skillicons.dev/icons?i=js,html,css,react,angular,jquery,bootstrap" alt="JavaScript, HTML, CSS, React, Angular, jQuery, Bootstrap"/>
+
+**Dados e ferramentas**
+
+<img src="https://skillicons.dev/icons?i=mysql,git,github,vscode" alt="MySQL, Git, GitHub, VS Code"/>
+
+<img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge" alt="SQL Server"/> <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge" alt="Power BI"/> <img src="https://img.shields.io/badge/DAX-2EA44F?style=for-the-badge" alt="DAX"/> <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge" alt="Excel"/>
+
+## 🐍 Minhas contribuições
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=anderson20021001&style=for-the-badge&color=3CB371&label=PROFILE+VIEWS"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/anderson20021001/anderson20021001/output/github-snake-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/anderson20021001/anderson20021001/output/github-snake.svg"/>
+    <img width="100%" alt="Cobrinha percorrendo o gráfico de contribuições" src="https://raw.githubusercontent.com/anderson20021001/anderson20021001/output/github-snake.svg"/>
+  </picture>
 </p>
 
----
-
-## 🚀 Sobre mim
-
-```yaml
-nome: Anderson André
-localização: Rio de Janeiro, Brasil
-formação: Análise e Desenvolvimento de Sistemas (cursando)
-cargo: Backend Developer (PHP) & Business Intelligence Developer
-foco_atual: Data Engineering, Power BI e boas práticas de backend
-curiosidade: apaixonado por transformar dados em decisões
-```
-
-- 💻 Desenvolvo back-end com **PHP**
-- 📊 Construo dashboards e relatórios com **Power BI**
-- 🗄️ Trabalho com **SQL Server** e **MySQL** no dia a dia
-- 🌱 Estudando **Engenharia de Dados** e ETL
-- 🤝 Aberto a oportunidades e colaborações em projetos de BI/Backend
-
----
-
-## 🛠️ Stack & Ferramentas
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=php,js,html,css,bootstrap,mysql,git,github,vscode"/>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
-  <img src="https://img.shields.io/badge/DAX-3CB371?style=for-the-badge"/>
-</p>
-
----
-
-## 📚 Aprendendo agora
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Data_Engineering-3CB371?style=flat-square"/>
-  <img src="https://img.shields.io/badge/ETL_%2F_Pipelines-3CB371?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Python_para_Dados-3CB371?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Cloud_%28Azure%29-3CB371?style=flat-square"/>
-</p>
-
-> 💡 Quer destacar repositórios aqui em cima? Use o recurso nativo do GitHub **"Pin repositories"** no seu perfil — assim que tiver 2-3 repositórios prontos, é só fixá-los que eles aparecem automaticamente, sem depender de imagens externas que podem quebrar.
-
----
-
-
-## 🌐 Conecte-se comigo
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/anderson01ass/"><img src="https://skillicons.dev/icons?i=linkedin" width="55"/></a>
-  <a href="https://www.instagram.com/andersonandre.ofc/"><img src="https://skillicons.dev/icons?i=instagram" width="55"/></a>
-  <a href="https://x.com/Anderso20858457"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white"/></a>
-</p>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=3CB371&height=120&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2EA44F,100:0D1117&height=110&section=footer"/>
